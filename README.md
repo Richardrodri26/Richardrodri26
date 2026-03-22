@@ -1,16 +1,26 @@
-## Hi there 👋
+# ⚡ ¡Hola! Soy Richard Rodríguez
 
-<!--
-**Richardrodri26/Richardrodri26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desarrollador Web | Full Stack Enthusiast | Aprendiz constante**
 
-Here are some ideas to get you started:
+Soy un desarrollador de Venezuela, actualmente en Barranquilla, Colombia, creando aplicaciones web que escalan. Me apasiona el código limpio, la arquitectura bien pensada y, sobre todo, seguir aprendiendo algo nuevo cada día.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👤 Quién soy
+* 🚀 **Dev Full Stack** enfocado en el ecosistema JavaScript/TypeScript.
+* 🧠 Fiel creyente del **Clean Code**, **SOLID** y las **Arquitecturas de sistema**.
+* 🤝 Proactivo, dinámico y siempre listo para trabajar en equipo.
+
+### 🏗️ ¿En qué estoy trabajando?
+* **En CS3:** Liderando la migración y mejora de sistemas críticos.
+* **Proyectos Personales:** Desarrollo herramientas que me mantienen curioso, desde lógica en Node.js hasta sistemas de facturación e inventario para pulir mi stack.
+* **Aprendizaje Continuo:** Siempre explorando nuevas fronteras en Backend y Frontend, experimentando con nuevas librerías solo por el placer de aprender.
+
+### 🛠️ Mi Stack Técnico
+* **Frontend:** Angular, Next.js, React, Tailwind CSS, Redux, Zustand.
+* **Backend:** Node.js, NestJS, Express, GraphQL (Apollo), REST APIs.
+* **DB & Tools:** PostgreSQL, MongoDB, Git, Azure DevOps, Jest, Playwright.
+
+### 📩 ¡Conectemos!
+* 📧 **Email:** [richardmanuel811@gmail.com](mailto:richardmanuel811@gmail.com)
+
+---
+*“Escribir código es fácil; escribir código que otros entiendan es el verdadero arte.”*
